@@ -13,6 +13,3 @@ Repository Contents :
 - Final Paper: Final project paper in PDF format.
 
 
-Author
-
-Martin Laroux
